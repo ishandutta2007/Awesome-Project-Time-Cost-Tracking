@@ -56,7 +56,7 @@ The **global time tracking software market** is estimated at **$3.2–4.1 billio
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description | License | Key Cost/Profitability Features |
+| Project | GitHub_Stars | Description | License | Key Cost/Profitability Features |
 |---------|-------|-------------|---------|--------------------------------|
 | [![Ever Gauzy Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers) **Ever Gauzy** | 8,950 | Open-source business management platform embedding time tracking with PM, invoicing, HR. Electron desktop timer with offline sync; multi-tenant; Docker/PostgreSQL. | AGPL-3.0 | Time logs, timesheets, activity monitoring, screenshots; project budgets & invoicing integrated |
 | [![Solidtime Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers) **Solidtime** | 9,179 | Modern open-source time-tracking app with native desktop app and automatic activity detection. | AGPL-3.0 | Time capture focus; cost/profitability features less developed than Kimai |
@@ -64,7 +64,7 @@ The **global time tracking software market** is estimated at **$3.2–4.1 billio
 | [![Traggo Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers) **Traggo** | 1,646 | Self-hosted tag-based time tracking (Go) with customizable dashboards. | GPL-3.0 | Tag-based categorization; no built-in cost/rate features—requires external calculation |
 | [![TimeTracker Stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers) **TimeTracker** | 654 | Self-hosted time tracking & invoicing for freelancers/teams: timers, projects, PDF & Peppol e-invoicing. Open-source Toggl/Clockify alternative. | GPL-3.0 | Timers, projects, PDF invoicing, Peppol e-invoicing; budget tracking |
 
-> **Sorting**: By GitHub stars descending (as of Dec 2026).
+> **Sorting**: By GitHub_Stars descending (as of Dec 2026).
 
 ### Additional Notable Open-Source Options
 
