@@ -211,7 +211,7 @@
         filter="url(#softGlow)"
         letter-spacing="0.3px">
     Curated SaaS &amp; Open-Source Tools for Labor Costing, Project Profitability &amp; Self-Hosted Time-Cost Platforms
-  </subtitle>
+  </text>
   
   <!-- Decorative separator line -->
   <g filter="url(#softGlow)">
